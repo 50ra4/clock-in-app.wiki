@@ -34,7 +34,7 @@ idとpasswordでログインするのは古い感じがするので、googleと�
 
 <img width="369" alt="スクリーンショット 2021-12-25 16 51 00" src="https://user-images.githubusercontent.com/48591598/147380695-22a70c4b-d4b5-45e0-9c61-7eb32c6c9ebe.png">
 
-<img width="367" alt="スクリーンショット 2021-12-25 16 51 14" src="https://user-images.githubusercontent.com/48591598/147380696-db46c32e-6799-42d4-9e3b-f3bb427ff415.png">
+<img width="371" alt="スクリーンショット 2021-12-25 17 40 21" src="https://user-images.githubusercontent.com/48591598/147381130-0f078768-28ff-4fd6-b59f-ae712a34b861.png">
 
 - （ユーザー）ホーム画面
 
