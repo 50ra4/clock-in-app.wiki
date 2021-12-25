@@ -51,7 +51,7 @@ Teams○litsに勤怠表のデザインをよせてますが、これが失敗�
 <img width="369" alt="スクリーンショット 2021-12-25 16 51 53" src="https://user-images.githubusercontent.com/48591598/147380698-52dd8c92-286b-4749-896c-6eaaa71a6b5d.png">
 
 
-＋を押すことで、入力画面が表示されます。
+鉛筆のアイコンを押すことで、入力画面が表示されます。
 スマホの場合、ダイアログに収まりきらないので、別画面に分けようかなと思ってます。
 
 <img width="366" alt="スクリーンショット 2021-12-25 17 35 58" src="https://user-images.githubusercontent.com/48591598/147381056-3a9906f0-2303-417c-aa1d-ebce853de43f.png">
